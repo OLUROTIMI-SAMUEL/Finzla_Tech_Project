@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Finzla_Tech_Project.props" />
+</Project>

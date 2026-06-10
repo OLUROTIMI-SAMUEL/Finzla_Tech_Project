@@ -1,0 +1,6 @@
+@Finzla_Tech_Project_HostAddress = http://localhost:5146
+
+GET {{Finzla_Tech_Project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

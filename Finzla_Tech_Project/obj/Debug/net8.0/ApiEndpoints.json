@@ -1,0 +1,25 @@
+[
+  {
+    "ContainingType": "Finzla_Tech_Project.Endpoints.WebhookEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapWebhookEndpoints\u003Eb__0_0",
+    "RelativePath": "webhooks/transactions",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Finzla_Tech_Project.Models.TransactionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "PostTransaction"
+  }
+]

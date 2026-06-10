@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Finzla_Tech_Project", "Finzla_Tech_Project\Finzla_Tech_Project.csproj", "{8C3C8562-C585-4EDE-8B2A-9115D11FB96D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Finzla_Tech_Project.Tests", "Finzla_Tech_Project.Tests\Finzla_Tech_Project.Tests.csproj", "{F1F5262E-57EF-4172-A139-D8749340760C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C3C8562-C585-4EDE-8B2A-9115D11FB96D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C3C8562-C585-4EDE-8B2A-9115D11FB96D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C3C8562-C585-4EDE-8B2A-9115D11FB96D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C3C8562-C585-4EDE-8B2A-9115D11FB96D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1F5262E-57EF-4172-A139-D8749340760C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1F5262E-57EF-4172-A139-D8749340760C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1F5262E-57EF-4172-A139-D8749340760C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1F5262E-57EF-4172-A139-D8749340760C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87A8E49C-7070-4378-9FFB-A578E8B8B805}
+	EndGlobalSection
+EndGlobal
